@@ -35,7 +35,6 @@ def test_guest_can_go_to_login_page_from_product_page(browser):
     login_page.should_be_login_page()
 
 
-@pytest.mark.need_review
 class TestUserAddToBasketFromProductPage:
     @pytest.fixture(scope="function", autouse=True)
     def setup(self, browser):
@@ -45,6 +44,7 @@ class TestUserAddToBasketFromProductPage:
         email = f"stepik_test_{uuid.uuid4().hex[:10]}@example.com"
         login_page.register_new_user(email, "StrongPassword123!")
 
+    @pytest.mark.need_review
     def test_user_can_add_product_to_basket(self, browser):
         page = ProductPage(browser, PRODUCT_URL)
         page.open()
