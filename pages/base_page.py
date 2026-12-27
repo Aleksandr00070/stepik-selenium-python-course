@@ -50,6 +50,14 @@ class BasePage:
 
         assert self.is_element_present(*MainPageLocators.LOGIN_LINK), "Login link is not presented"
 
+    def go_to_basket_page(self):
+        from .basket_page import BasketPage
+        from .locators import BasketPageLocators
+
+        basket_link = self.browser.find_element(*BasketPageLocators.BASKET_LINK)
+        basket_link.click()
+        return BasketPage(self.browser, self.browser.current_url)
+
     def solve_quiz_and_get_code(self):
         alert = self.browser.switch_to.alert
         x = alert.text.split(" ")[2]

@@ -20,3 +20,9 @@ class ProductPageLocators:
     PRODUCT_PRICE = (By.CSS_SELECTOR, ".product_main .price_color")
     SUCCESS_MESSAGE = (By.CSS_SELECTOR, ".alert-success .alertinner strong")
     BASKET_TOTAL = (By.CSS_SELECTOR, ".alert-info .alertinner strong")
+
+
+class BasketPageLocators:
+    BASKET_LINK = (By.CSS_SELECTOR, ".basket-mini a.btn-default")
+    EMPTY_BASKET_MESSAGE = (By.CSS_SELECTOR, "#content_inner > p")
+    BASKET_ITEMS = (By.CSS_SELECTOR, ".basket-items .row")
