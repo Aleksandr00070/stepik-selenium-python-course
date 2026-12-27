@@ -17,11 +17,18 @@
 - `test_items.py` — тест наличия кнопки добавления в корзину для выбранного языка;
 - `module2/` — домашние задания из модуля 2.
 
+## Соответствие заданиям Stepik
+
+- **3.1 (Git/GitHub):** репозиторий с осмысленной историей коммитов, `README.md` и решениями задач предыдущего модуля в `module2/`.
+- **3.6 (параметризация языка):** `conftest.py` с опцией `--language` и фикстурой `browser`; `test_items.py` с проверкой кнопки добавления в корзину.
+- **4.3 (финальный проект Page Object):** `pages/` (Page Object и локаторы в `pages/locators.py`), `test_main_page.py`, `test_product_page.py`, `pytest.ini`, `requirements.txt`.
+
 ## Установка и запуск
 
 ```bash
 pip install -r requirements.txt
 pytest --language=es test_items.py
+pytest -v --tb=line --language=en -m need_review
 pytest test_main_page.py test_product_page.py
 ```
 
